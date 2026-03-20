@@ -64,7 +64,7 @@ function ProductTable() {
         <img src={product.image} alt={product.name} />
         <span>{product.name}</span>
       </td>
-       <td>{product.paymentnumber}</td>
+      
       <td>{product.brand}</td>
       <td>{product.ID}</td>
       <td>{product.stock}</td>

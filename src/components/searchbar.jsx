@@ -6,7 +6,11 @@ function SearchBar() {
       <div className="wholecontainer">
     <div className="searchbar">
 
+ {/* Left */}
       <div className="searchbar-left">
+         <div className="logo">
+        <img src="/images/logo2.jpg" alt= "logo"/>
+        </div>
         <h2>Overview</h2>
       </div>
 
